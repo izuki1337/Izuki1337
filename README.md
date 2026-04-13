@@ -1,33 +1,13 @@
 <div align="center">
 
-## ✦ Izuki
+*Code is just a reflection of the mind. I seek elegance in logic, and peace in minimalism. No noise, just focus.*
 
-*Crafting digital simplicity.*
+<br><br>
 
-</div>
+`TypeScript` · `React` · `Node.js` · `Rust`
 
-<br>
+<br><br>
 
-Welcome to my digital space. I am a developer who values clean architecture, thoughtful design, and the quiet elegance of well-written code. 
+<img src="https://github-readme-stats.vercel.app/api?username=izuki1337&hide_border=true&theme=transparent&hide_title=true&hide_rank=true&show_icons=true&text_color=888888&icon_color=cccccc" height="130" alt="" />
 
-### Current State
-- 🔭 **Working on:** Minimalist web applications and modern interfaces.
-- 🌱 **Learning:** Advanced system design and performance optimization.
-- 🤝 **Open to:** Thoughtful conversations and collaborative projects.
-
-### The Toolkit
-*Instead of flashy badges, these are the tools I quietly rely on:*
-<br>
-`JavaScript` `TypeScript` `React` `Node.js` `Next.js` `Tailwind CSS`
-
-### Overview
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=izuki1337&hide_border=true&theme=transparent&show_icons=true" height="150" alt="Izuki's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=izuki1337&hide_border=true&theme=transparent&layout=compact" height="150" alt="Izuki's Top Languages" />
-</p>
-
-<br>
-
-<div align="center">
-  <i>Thank you for visiting. Have a wonderful day.</i>
 </div>
